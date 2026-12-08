@@ -1,4 +1,4 @@
-WFROZ + FIREBASE — PACOTE UNIFICADO
+JC CELL + FIREBASE — PACOTE UNIFICADO
 
 ANTES DE USAR: este pacote já inclui a interface original, estilos, logo, login Google e sincronização básica de ordens/clientes/técnicos em um documento Firestore. Você ainda precisa colocar a configuração do SEU projeto Firebase. Não há como eu criar isso sem acesso à sua conta Google/Firebase.
 
@@ -8,7 +8,7 @@ ANTES DE USAR: este pacote já inclui a interface original, estilos, logo, login
 4) Copie firebase-config.example.js para firebase-config.js e preencha apiKey, authDomain, projectId e appId com a configuração real exibida no Firebase.
 5) Publique firestore.rules em Firestore > Rules.
 6) Sirva a pasta por HTTP (não abra index.html com file://). Exemplo: abra terminal na pasta e execute: python -m http.server 8000. Acesse http://localhost:8000.
-7) Para criar o primeiro administrador: entre uma vez com Google em auth-demo não é necessário; use a aplicação, copie o UID pelo Authentication > Users no Console Firebase. Crie manualmente Firestore: businesses/minha-assistencia (campo name = Minha assistência) e subcoleção members/{UID} com role=admin, active=true, displayName e email.
+7) Para criar o primeiro administrador: entre uma vez com Google em auth-demo não é necessário; use a aplicação, copie o UID pelo Authentication > Users no Console Firebase. Crie manualmente Firestore: businesses/minha-assistencia (campo name = JC CELL) e subcoleção members/{UID} com role=admin, active=true, displayName e email.
 8) Saia/entre novamente no app. Funcionários também precisam entrar com Google e ter documento members/{UID} com role=employee e active=true.
 
 IMPORTANTE: a configuração Firebase web não é uma chave privada. Nunca publique service account/private keys.

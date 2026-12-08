@@ -27,12 +27,12 @@ async function login() {
 async function loadData() {
   if (!currentUser || !member) throw new Error("Entre com uma conta Google autorizada.");
   const snap = await getDoc(mainRef());
-  if (!snap.exists()) { try { return {...{business:"Minha assistência", orders:[], clients:[], technicians:[]}, ...JSON.parse(localStorage.getItem("conserta-demo-v1")||"{}")}; } catch { return {business:"Minha assistência", orders:[], clients:[], technicians:[]}; } }
-  const d=snap.data(); return {business:d.business||"Minha assistência",orders:d.orders||[],clients:d.clients||[],technicians:d.technicians||[]};
+  if (!snap.exists()) { try { return {...{business:"JC CELL", orders:[], clients:[], technicians:[]}, ...JSON.parse(localStorage.getItem("conserta-demo-v1")||"{}")}; } catch { return {business:"JC CELL", orders:[], clients:[], technicians:[]}; } }
+  const d=snap.data(); return {business:d.business||"JC CELL",orders:d.orders||[],clients:d.clients||[],technicians:d.technicians||[]};
 }
 async function saveData(data) {
   if (!currentUser || !member) return;
-  await setDoc(mainRef(), {business:data.business||"Minha assistência",orders:data.orders||[],clients:data.clients||[],technicians:data.technicians||[],updatedAt:serverTimestamp(),updatedBy:currentUser.uid});
+  await setDoc(mainRef(), {business:data.business||"JC CELL",orders:data.orders||[],clients:data.clients||[],technicians:data.technicians||[],updatedAt:serverTimestamp(),updatedBy:currentUser.uid});
 }
 async function logout(){await signOut(auth);currentUser=null;member=null;const b=document.getElementById("google-setup");if(b)b.textContent="Entrar com Google / Sincronizar";}
 onAuthStateChanged(auth, async user=>{

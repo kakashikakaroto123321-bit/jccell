@@ -167,3 +167,58 @@ h1{color:#fff;font-weight:900;letter-spacing:-1.35px}.subtitle{color:#a9c9f3;fon
 .checklist-option:has(input:checked){border-color:#00cfff;background:rgba(0,145,255,.22);box-shadow:0 0 0 1px rgba(0,207,255,.15)}
 .checklist-option input{width:18px;height:18px;accent-color:#00bfff;flex:0 0 auto;cursor:pointer}
 @media(max-width:560px){.checklist-options{grid-template-columns:1fr}}
+
+
+/* ===== JC CELL — identidade visual preto e amarelo ===== */
+:root{
+  --ink:#171717;--muted:#77736a;--line:#e8e3d4;--bg:#f7f6f1;
+  --blue:#e6b800;--blue-dark:#c99f00;--nav:#101010;
+}
+button:focus-visible,input:focus-visible,select:focus-visible{outline-color:#e6b800}
+.sidebar{background:#101010;color:#e9e4d5}
+.brand-mark{background:linear-gradient(145deg,#ffd633,#d6a900);color:#111;box-shadow:0 5px 16px #e6b80040}
+.brand strong span{color:#ffd633}
+.workspace{background:#1c1c1c;border-color:#333}
+.workspace-icon{background:#292929;color:#ffd633}
+.nav-item:hover{background:#252525}
+.nav-item.active{background:#3a310d;color:#fff;box-shadow:inset 3px 0 #ffd633}
+.nav-count{background:#2b2b2b;color:#f4d45b}
+.help-card{background:#191919;border-color:#333}
+.help-icon{border-color:#b99400;color:#ffd633}
+.help-card button{color:#ffd633}
+.profile{border-color:#333}
+.avatar,.top-avatar{background:#fff1b8;color:#5c4800}
+.top-avatar{background:#fff1b8;color:#5c4800}
+.primary-btn{background:#e6b800;color:#171300;box-shadow:0 3px 7px #e6b80030}
+.primary-btn:hover{background:#c99f00;color:#111}
+.secondary-btn{color:#3c3828}
+.wave{color:#d6a900}
+.blue,.stat-icon.blue{background:#fff3bd;color:#725900}
+.quick-action:hover{background:linear-gradient(90deg,#29230d,#171717)}
+.quick-action b{color:#ffd633}
+.quick-icon.blue{background:#51420b;color:#ffe16b}
+.tip-box{background:#171717;border-color:#5a490b}
+.tip-box strong{color:#ffe16b}
+.tip-box p{color:#d4cda9}
+.list-panel{background:linear-gradient(145deg,#171717,#090909)}
+.list-toolbar select,.search-box{background:#111;border-color:#57470c;color:#f3edcf}
+.search-box input{color:#fff8d8}
+.search-box input::placeholder{color:#b6a76b}
+.empty-state{color:#d2c99f}
+.empty-state strong{color:#fff8df}
+.modal{background:linear-gradient(145deg,#1b1b1b,#090909);border-color:#c49c00;box-shadow:0 25px 90px #000b,0 0 35px #e6b80022}
+.field-group label{color:#f0d978}
+.field-group input,.field-group select,.field-group textarea,.field-input{background:#111;color:#fff8df;border-color:#67530c}
+.field-group input:focus,.field-group select:focus,.field-group textarea:focus,.field-input:focus{border-color:#ffd633;box-shadow:0 0 0 3px #ffd63320}
+.settings-panel{color:#eee6c8}
+.muted{color:#c3b98e}
+.disclaimer{background:#171717;border-color:#57470c;color:#d8cda4}
+.brand-mark img,.top-brand-mark img{background:linear-gradient(135deg,#ffd633,#c99f00)}
+.top-brand-mark{box-shadow:0 0 24px #e6b80055}
+.checklist-options{border-color:#51440f;background:rgba(20,18,10,.55)}
+.checklist-option{background:rgba(55,46,13,.45);color:#fff6d2}
+.checklist-option:has(input:checked){border-color:#ffd633;background:rgba(230,184,0,.18);box-shadow:0 0 0 1px rgba(255,214,51,.15)}
+.checklist-option input{accent-color:#e6b800}
+.status-aguardando{background:#3d320c;color:#ffe16b;border-color:#b28d00}
+.row-menu{color:#e6b800}
+.row-menu:hover{color:#fff;text-shadow:0 0 10px #e6b800}
