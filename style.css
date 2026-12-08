@@ -156,7 +156,7 @@ h1{color:#fff;font-weight:900;letter-spacing:-1.35px}.subtitle{color:#a9c9f3;fon
 @media(max-width:900px){.topbar{padding:0 14px}.content{padding:22px 14px}.stats-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.dashboard-grid{grid-template-columns:1fr}.top-actions{gap:8px}}
 @media(max-width:560px){.stats-grid{grid-template-columns:1fr}.topbar{gap:8px}.breadcrumb{display:none}.top-brand small{display:none}.top-actions .today{font-size:10px}.admin-block div:nth-child(2){display:none}.welcome-row,.page-heading{align-items:flex-start;flex-direction:column}.primary-btn{max-width:100%}}
 
-/* Logo WFROZ fornecida pelo usuário */
+/* Identidade visual JC CELL */
 .brand-mark img,.top-brand-mark img{width:100%;height:100%;object-fit:contain;display:block;background:linear-gradient(135deg,#087bff,#00d9ff);border-radius:inherit;padding:2px}
 .top-brand-mark{overflow:hidden;border-radius:13px;box-shadow:0 0 24px #007bff66}
 
@@ -222,3 +222,108 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline-color:#e6b
 .status-aguardando{background:#3d320c;color:#ffe16b;border-color:#b28d00}
 .row-menu{color:#e6b800}
 .row-menu:hover{color:#fff;text-shadow:0 0 10px #e6b800}
+
+
+/* ===== JC CELL — tema completo preto e amarelo (sem identidade WFROZ) ===== */
+:root{
+  color-scheme:dark;
+  --ink:#f5f1dc;
+  --muted:#c2b98e;
+  --line:#51450f;
+  --bg:#111111;
+  --blue:#f2c400;
+  --blue-dark:#d5aa00;
+  --nav:#080808;
+}
+body,.app-shell,.main{background:#111111;color:#f5f1dc}
+.sidebar{background:#080808;color:#f5e9ad;border-right:1px solid #3b320d}
+.brand-mark,.top-brand-mark{
+  display:grid;place-items:center;
+  background:linear-gradient(145deg,#ffe15a,#d5aa00);
+  color:#111;font:900 16px Manrope,sans-serif;letter-spacing:-1px;
+  border:1px solid #ffe778;box-shadow:0 0 20px #f2c40035;
+}
+.brand strong,.top-brand strong{color:#fff8d9}
+.brand strong span,.top-brand strong span{color:#ffd633}
+.workspace,.help-card{background:#191919;border-color:#51450f}
+.workspace-icon,.help-icon{background:#302707;color:#ffe15a;border-color:#806600}
+.nav-label,.eyebrow{color:#f2cf35}
+.nav-item{color:#d8d0ae}
+.nav-item:hover{background:#28220b;color:#fff}
+.nav-item.active{background:#4a3c08;color:#ffe45c;box-shadow:inset 3px 0 #ffd633}
+.nav-count{background:#342b08;color:#ffe45c}
+.help-card strong,.profile strong,.workspace strong{color:#fff6d2}
+.help-card p,.workspace small,.profile small{color:#c2b98e}
+.help-card button{color:#ffd633}
+.profile{border-color:#40370f}
+.avatar,.top-avatar{background:#ffe27a;color:#171300}
+.main{background:#111}
+.topbar{background:#0b0b0b;border-color:#40370f;color:#f5edcf}
+.breadcrumb,.today,.top-brand small{color:#c4b77d}
+.breadcrumb strong,.admin-block strong{color:#fff4c4}
+.date-block,.clock-block,.admin-block{border-color:#51450f}
+.header-symbol,.wave{color:#ffd633}
+.icon-button,.secondary-btn{background:#1b1b1b;color:#f3df83;border-color:#66540b}
+.content{background:#111}
+h1,h2,.panel-heading h2,.settings-panel h2{color:#fff6d7}
+.subtitle,.panel-heading p,.stat-foot,.muted{color:#c2b98e}
+.primary-btn{background:#f2c400;color:#151200;border:1px solid #ffe15a;box-shadow:0 4px 16px #f2c40024}
+.primary-btn:hover{background:#ffda28;color:#111}
+.secondary-btn:hover{border-color:#f2c400;color:#ffe15a}
+.stat-card,.panel,.list-panel,.settings-panel{
+  background:linear-gradient(145deg,#202020,#151515);
+  border:1px solid #51450f;color:#f5f1dc;
+  box-shadow:0 8px 24px #0006;
+}
+.stat-card:hover,.panel:hover{border-color:#8d7100}
+.stat-top{color:#e0d5a8}
+.stat-icon,.blue,.stat-icon.blue{background:#4a3c08;color:#ffe15a}
+.stat-icon.purple,.quick-icon.purple{background:#302414;color:#f2d18a}
+.stat-icon.green,.quick-icon.green{background:#173321;color:#8fe0a7}
+.stat-icon.orange{background:#3d2a0b;color:#ffd17a}
+.stat-value{color:#fff7d7}
+.status-dot.blue-dot{background:#f2c400}
+.status-dot.purple-dot{background:#d7ad48}
+.status-dot.green-dot{background:#70c98d}
+.status-dot.orange-dot{background:#e7a94b}
+thead{background:#29230d}
+th{color:#f3d95e;border-color:#51450f}
+td{color:#e0d7b5;border-color:#3d350f}
+.customer-cell strong{color:#fff5cf}
+.customer-cell small{color:#c2b98e}
+.order-id,.text-btn{color:#ffdc35}
+.mini-avatar{background:#453909;color:#ffe36b}
+.status-aguardando{background:#493b08;color:#ffe15a;border-color:#a78600}
+.status-em-andamento{background:#3d3210;color:#f1d27a;border-color:#8c710d}
+.status-aguardando-peça{background:#3b2c12;color:#eac78a;border-color:#8a6422}
+.status-concluída,.status-entregue{background:#173321;color:#9ce0ad;border-color:#397b4b}
+.row-menu{color:#f2ce35}
+.quick-action{background:transparent;border-color:#3e350f}
+.quick-action:hover{background:linear-gradient(90deg,#302707,#171717)}
+.quick-action strong{color:#fff4c9}
+.quick-action small{color:#c2b98e}
+.quick-action b{color:#ffd633}
+.quick-icon.blue{background:#51420b;color:#ffe16b}
+.tip-box,.disclaimer{background:#1b1b1b;border:1px solid #66540b;color:#e5d9a9}
+.tip-box strong{color:#ffe15a}
+.tip-box p{color:#d0c59b}
+.footer-note{color:#a99a60}
+.list-toolbar select,.search-box,.field-group input,.field-group select,
+.field-group textarea,.field-input{
+  background:#101010;color:#fff6d7;border:1px solid #66540b;
+}
+.search-box input{color:#fff6d7}
+.search-box input::placeholder{color:#b8a96b}
+.field-group label{color:#f2d85d}
+.field-group input:focus,.field-group select:focus,.field-group textarea:focus,
+.field-input:focus{border-color:#ffd633;box-shadow:0 0 0 3px #ffd63320}
+.modal{background:linear-gradient(145deg,#202020,#0d0d0d);border:1px solid #b28e00;box-shadow:0 25px 90px #000d,0 0 35px #e6b80022}
+.modal-header{border-color:#51450f}
+.empty-state{color:#cfc39a}
+.empty-state strong{color:#fff5d1}
+.checklist-options{border-color:#66540b;background:#191919}
+.checklist-option{background:#26200b;border-color:#66540b;color:#fff2bd}
+.checklist-option:has(input:checked){border-color:#ffd633;background:#4a3c08;box-shadow:0 0 0 1px #ffd63325}
+.checklist-option input{accent-color:#f2c400}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #ffd633}
+@media(max-width:900px){.sidebar{background:#080808}}
